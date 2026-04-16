@@ -8,8 +8,7 @@ We design and operate proprietary signal systems that turn noisy market, macro, 
 
 | Product | Audience | Home |
 |---|---|---|
-| **FinTurb** — systemic-risk dashboards, regime monitors, liquidity intelligence | Family offices, CIOs, quant desks | [finturb.com](https://www.finturb.com) |
-| **RiskRegime** — regime research, backtests, and analyst commentary | Active investors, researchers | [riskregime.com](https://www.riskregime.com) |
+| **FinTurb** — systemic-risk dashboards, regime monitors, liquidity intelligence | Family offices, CIOs, quant desks, active investors, risk managers, day traders, hedge funds| [finturb.com](https://www.finturb.com) |
 | **FinTurb Analytics MCP** — 26 tools + 3 resources for Claude, ChatGPT, Cursor, and any MCP-compliant client | Anyone with an AI assistant | [finturb.com/mcp-access](https://www.finturb.com/mcp-access) · [repo ↓](https://github.com/ai-intellicore/finturb-mcp) |
 | **FinTurb Signals API** — authenticated REST endpoints for the same signal stack | Institutional integrations | [api.finturb.com](https://api.finturb.com) |
 
